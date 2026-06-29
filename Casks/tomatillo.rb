@@ -7,7 +7,7 @@ cask "tomatillo" do
   desc "Pomodoro focus timer that lives in the menu bar"
   homepage "https://github.com/vistrcm/tomatillo"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Tomatillo.app"
 end
